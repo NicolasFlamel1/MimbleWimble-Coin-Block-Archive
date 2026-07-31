@@ -63,3 +63,4 @@ python3 main.py mainnet http://localhost:3413 1524200 50
 * [Floonet blocks 1300000-1399999](https://github.com/NicolasFlamel1/MimbleWimble-Coin-Block-Archive/releases/download/Floonet_Blocks_1300000-1399999/floonet_blocks_1300000-1399999.zip)
 * [Floonet blocks 1400000-1499999](https://github.com/NicolasFlamel1/MimbleWimble-Coin-Block-Archive/releases/download/Floonet_Blocks_1400000-1499999/floonet_blocks_1400000-1499999.zip)
 * [Floonet blocks 1500000-1599999](https://github.com/NicolasFlamel1/MimbleWimble-Coin-Block-Archive/releases/download/Floonet_Blocks_1500000-1599999/floonet_blocks_1500000-1599999.zip)
+* [Floonet blocks 1600000-1699999](https://github.com/NicolasFlamel1/MimbleWimble-Coin-Block-Archive/releases/download/Floonet_Blocks_1600000-1699999/floonet_blocks_1600000-1699999.zip)
